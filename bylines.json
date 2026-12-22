@@ -1,0 +1,13 @@
+{
+  "note": "Only articles whose byline names are all on this list enter the library. Edit the list to add or remove writers.",
+  "approved": [
+    "Laura Pitcher", "Solomon PM", "Alex Peters", "Isabel Bekele", "Elliot Hoste",
+    "Isobel Van Dyke", "Tiarna", "Dominique Sisley", "Thom Waite", "Habi Diallo",
+    "Serena Smith", "Ted Stansfield"
+  ],
+  "feed": "https://www.dazeddigital.com/rss",
+  "labels": {
+    "fashion": "Fashion", "beauty": "Beauty", "music": "Music", "film-tv": "Film & TV",
+    "art-photography": "Art & Photography", "artsandculture": "Arts & Culture", "life-culture": "Life & Culture"
+  }
+}
